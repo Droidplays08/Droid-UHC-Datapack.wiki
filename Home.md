@@ -6,3 +6,4 @@ In this wiki, you can find the following information:
 - [Game Commands](https://github.com/Droidplays08/Droid-UHC-Datapack/wiki/Game-Commands)
 - [Recipe - Basic Recipe](https://github.com/Droidplays08/Droid-UHC-Datapack/wiki/Recipe-‐-Basic-Recipe)
 - [Recipe - Special Weapons & Tools](https://github.com/Droidplays08/Droid-UHC-Datapack/wiki/Recipe-‐-Special-Weapons-&-Tools)
+- [Recipe - Special Items](https://github.com/Droidplays08/Droid-UHC-Datapack/wiki/Recipe-‐-Special-Items)
