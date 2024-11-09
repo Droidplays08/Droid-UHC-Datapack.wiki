@@ -1,0 +1,1 @@
+Although there are no actual new commands in the game, there are a few "functions" that you can run with /function *function_name*
