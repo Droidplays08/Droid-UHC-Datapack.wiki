@@ -20,5 +20,5 @@ To "start game" manually, type this command. A short countdown will happen befor
 
 If you wish to start the game without the countdown, use this command.
 
-
+-----------------------------------------
 The above are the basic command that would be important. Any other commands are mainly for inner workings of the datapack.
