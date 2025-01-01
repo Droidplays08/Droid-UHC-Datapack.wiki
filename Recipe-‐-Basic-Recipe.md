@@ -1,6 +1,6 @@
 This page will display all current basic recipe. These are mainly QofL recipe.
 
-Apple x4:
+Apple x4: (Only for v2.1-2.3)
 
 ![Screenshot 2024-11-10 055658](https://github.com/user-attachments/assets/263ac9d6-0ba7-4cbc-924e-7a640e31d083)
 
@@ -41,7 +41,7 @@ Experience Bottle x4:
 - Glass Bottle x1
 
 
-Flint x2:
+Flint x2: (Only for v2.1-2.3)
 
 ![Screenshot 2024-11-10 060333](https://github.com/user-attachments/assets/854029c7-ac9e-40af-87a8-2f3ff1058b0f)
 
